@@ -8,6 +8,24 @@ This project involves the automated extraction, transformation, and analysis of 
 
 The ETL (Extract, Transform, Load) methodology is employed to automate the data pipeline, ensuring data accuracy and consistency. Additionally, data visualization tools are used to present key findings effectively.
 
+## Status (as of 30 Nov 2026)
+
+- **Default branch:** `main`. **Last commit on it:** 28 Sep 2023.
+- **Open PRs:** 0.
+- **Summary:** ETL scripts, SQL and Power BI dashboards for UK Traffic Commissioner data (2023 project).
+
+### Features built
+- Python ETL scripts (`Code/`)
+- SQL scripts and a MySQL Workbench model (`SQL/`)
+- Power BI reports and PNG charts (`Data_Visulisation/`)
+- Task brief and presentation
+
+### Left to build / known gaps
+- No requirements file and no tests
+- Archive since Sep 2023 [Assumption]
+
+> This status section was added on 30 Nov 2026 from a review of the code, docs and open PRs. The rest of this README is the existing documentation, kept as it was.
+
 ## Table of Contents
 
 - [Project Description](#traffic-data-analysis--etl-automation)
@@ -104,3 +122,28 @@ Contributions are welcome! If you'd like to contribute to this project, please f
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Tech stack
+
+Python, MySQL, Power BI.
+
+## Deployment
+
+Not documented in the repo.
+
+## Project structure
+
+- `Code/`
+- `Data_Visulisation/`
+- `Presentation.pptx`
+- `README.md`
+- `SQL/`
+- `Task.pdf`
+
+## Open PRs
+
+None open as of 30 Nov 2026.
+
+## Ownership
+
+Maintained by Karan Bhatt / Ideentrix.
